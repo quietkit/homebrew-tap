@@ -1,6 +1,6 @@
 cask "querly" do
-  version "2.3.0,38"
-  sha256 "d5657f105a77e0ac6757babd7bce2cc88d0aa83e861e279a8eaa5790bbe819c8"
+  version "2.4.0,39"
+  sha256 "58d0a9130922bfe99b59d3ae6ac2d56016ead7180c36729a5996362a093e900b"
 
   url "https://downloads.quietkit.app/querly/Querly-#{version.csv.first}.dmg"
   name "Querly"
