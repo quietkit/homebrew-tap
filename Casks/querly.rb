@@ -1,8 +1,8 @@
 cask "querly" do
-  version "2.5.0,40"
-  sha256 "597c6676e39221456b91e261544f558c91e7579b638e2d5331da7e2188d43fed"
+  version "2.6.0,42"
+  sha256 "267ff51edebc35394df23a5d47f9ee953f5592c00f1c6be0dd62d6630f9a285a"
 
-  url "https://downloads.quietkit.app/querly/Querly-#{version.csv.first}.dmg"
+  url "https://downloads.quietkit.app/querly/QueryVane-#{version.csv.first}.dmg"
   name "Querly"
   desc "Native database client"
   homepage "https://querly.quietkit.app/"
