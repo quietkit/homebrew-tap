@@ -3,7 +3,7 @@ cask "forge" do
   sha256 "6d519987e3c5752d44adffe0f5a695bcd958a9ad8de121f3e0dc4cd81ac57f6d"
 
   url "https://downloads.quietkit.app/forge/Forge-#{version}-universal.dmg"
-  name "Forge"
+  name "HttpVane"
   desc "Fast, lightweight API client for .http files"
   homepage "https://forge.quietkit.app/"
 
